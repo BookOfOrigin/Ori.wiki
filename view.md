@@ -1,0 +1,1 @@
+A view is the code responsible for displaying the output to the user (typically html). Views in Ori are based on [Smarty](http://www.smarty.net/) and use [Layout](layout) to generate HTML.

@@ -1,0 +1,1 @@
+Models do the processing for the application. They communicate with the database, process the data and provide a result of some kind.

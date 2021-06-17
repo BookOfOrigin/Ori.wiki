@@ -1,4 +1,4 @@
-To jump start Ori simply clone the repo, chmod 777 templates_c, hidden/config/local, hidden/config/cache, hidden/keys, hidden/locks and hidden/logs. If you're going to be using a database configure it in hidden/config/databases.json.
+To jump start Ori simply clone the repo, chmod 777 templates_c, hidden/config/local, hidden/config/cache and hidden/logs. If you're going to be using a database configure it in hidden/config/databases.json.
 
 ## Add a new route:
 
@@ -23,4 +23,4 @@ To jump start Ori simply clone the repo, chmod 777 templates_c, hidden/config/lo
 
 ## Additional notes
 
-The other systems in Ori are useful for making things easier, but are not required.
+The other systems in Ori are useful for making things easier, but are not required. 
